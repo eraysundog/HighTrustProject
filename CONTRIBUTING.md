@@ -1,4 +1,4 @@
-# Contributing to KingMaker
+# Contributing to High Trust Project
 
 Thank you for interest in helping build high-trust communities.
 
