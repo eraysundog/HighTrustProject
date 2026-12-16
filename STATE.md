@@ -3,7 +3,7 @@
 Last updated: 2026-12-15
 
 ## Status
-Repository renamed to HighTrustProject. Foundation documents updated to position this as the personal and organizational performance operating system. Evidence base expanded. No application code yet.
+Repository renamed to HighTrustProject. Evidence base restructured with tiers. Protocol library created with 8 initial protocols. No application code yet.
 
 ## Decisions so far
 - Project name: High Trust Project
@@ -11,7 +11,8 @@ Repository renamed to HighTrustProject. Foundation documents updated to position
 - Owner / primary contact: Ethan Walton (eraysundog)
 - Organizational home: Provisionary Living Systems
 - Primary purpose: Performance & mindset OS (habits, deep work, protocols, reviews, trust behaviors) that equips people to found and steward high-trust living systems
-- Evidence base: see EVIDENCE_BASE.md (Atomic Habits, Deep Work, Power of Habit, Speed of Trust, 12 Rules for Life, Beyond Order + Lally/Wood/Gollwitzer research + top Modern Wisdom and Diary of a CEO episodes)
+- Evidence base: see EVIDENCE_BASE.md (now tiered: Core / Supporting / Motivational)
+- Protocol library: /protocols/ with index and 8 concrete protocols ready for dashboard ingestion
 - Relationship: complementary to Living Network App and the field toolkit
 
 ## Open questions
@@ -21,7 +22,7 @@ Repository renamed to HighTrustProject. Foundation documents updated to position
 - Content strategy for YouTube / Instagram that feeds the app
 
 ## Next steps
-1. Scaffold minimal Next.js dashboard and link/confirm Vercel deployment.
+1. Scaffold minimal Next.js dashboard that reads the protocol library.
 2. Define core data models (habits, deep work sessions, protocols, reviews, trust behaviors).
 3. Prioritize first three modules for pilot.
 4. Align with Living Network App architecture where useful.
