@@ -2,59 +2,59 @@
 
 Last updated: 2026-12-15
 
-## Books
+## Source Tiers
 
-### Core (original)
-- **Atomic Habits** — James Clear  
-  Systems over goals, identity-based habits, four laws, environment design.
-- **Deep Work** — Cal Newport  
-  Focused cognitive work vs. shallow work; rituals and attention architecture.
-- **The Power of Habit** — Charles Duhigg  
-  Cue-routine-reward loop; keystone habits.
+### Core (mechanisms with strong evidence or direct operational value)
+- Atomic Habits (Clear) — systems, identity, environment
+- Deep Work (Newport) — attention architecture
+- The Speed of Trust (Covey) — trust economics and behaviors
+- Lally et al. 2010 — habit formation curves
+- Wood & Rünger 2016 — Psychology of Habit (context cues, dual-process, goal-habit interface)
+- Gollwitzer & Sheeran 2006 — implementation intentions meta-analysis
+- Huberman-derived circadian and dopamine protocols (via episodes)
 
-### Added
-- **The Speed of Trust** — Stephen M. R. Covey  
-  Trust as an economic variable (high trust = speed up, cost down; low trust = trust tax).  
-  4 Cores of Credibility (Integrity, Intent, Capabilities, Results).  
-  13 Behaviors that build trust. 5 Waves (self → relationship → organizational → market → societal).  
-  Directly relevant to high-trust community founding and stewardship.
+### Supporting (high-utility framing and complementary evidence)
+- The Power of Habit (Duhigg) — cue-routine-reward
+- 12 Rules for Life (Peterson) — responsibility, order/chaos, meaning
+- Beyond Order (Peterson) — balance against excess order
+- Singh et al. 2024 — systematic review/meta-analysis on time to form health habits
+- Behavioral sleep intervention systematic reviews (BCT taxonomies for sleep and cognition)
+- Jocko Willink / extreme ownership framing
+- Anna Lembke dopamine and craving boundaries
 
-- **12 Rules for Life** — Jordan B. Peterson  
-  Antidote to chaos. Personal responsibility, order vs. chaos, meaning over happiness.  
-  Key rules for performance OS: stand up straight (posture/status), treat yourself like someone you are responsible for helping, compare yourself to who you were yesterday, set your house in order before criticizing the world, pursue what is meaningful, tell the truth.
+### Motivational / Reach (high-engagement content for protocols and channels)
+- Modern Wisdom episodes: Huberman (cortisol/sleep, brain tools), Goggins, Peterson, Brooks, Hormozi, Greenberg, Duhigg
+- Diary of a CEO episodes: Clear, Lembke, Peterson, Gawdat, Eyal, Willink, Sinek, Dispenza
 
-- **Beyond Order** — Jordan B. Peterson  
-  12 more rules. Balance against excess order as well as chaos.  
-  Imagine who you could be and aim single-mindedly; do not hide problems in the fog; take on responsibility; abandon ideology; make room for beauty; investigate painful memories.
+## Research (expanded)
+- Lally et al. 2010 — How are habits formed
+- Wood & Rünger 2016 — Psychology of Habit (Annual Review)
+- Gollwitzer & Sheeran 2006 — Implementation Intentions and Goal Achievement (meta-analysis)
+- Singh et al. 2024 — Time to Form a Habit: Systematic Review and Meta-Analysis of Health Behaviour Habit Formation
+- Systematic reviews of behavioral sleep programs and circadian interventions for mood, cognition, and performance
+- Supporting literature on attention restoration and social baseline / trust measurement (to be expanded)
 
-## Research (retained)
-Lally et al. 2010 (habit formation curves), Wood & Rünger 2016 (Psychology of Habit), Gollwitzer & Sheeran 2006 (implementation intentions), plus supporting habit and behavior-change literature.
+## Books (full list by tier)
+See tiers above. All retained.
 
-## Podcasts — Top Performing Relevant Episodes
+## Podcasts
+See Motivational / Reach tier. Episodes remain listed by guest for content pipeline use.
 
-### Modern Wisdom (Chris Williamson)
-High-signal episodes for habits, performance, mindset, and protocols:
-- Andrew Huberman on cortisol, morning light, and sleep
-- David Goggins — mastery under pressure / decision-making when the body wants to quit
-- Jordan Peterson — destroying negative beliefs / personal responsibility
-- Andrew Huberman — tools to hack the brain
-- Arthur Brooks — happiness research and routines
-- Alex Hormozi — ambition, systems, and doing hard things
-- Spencer Greenberg — evidence-based self-improvement techniques distilled from hundreds of sources
-- Charles Duhigg (dense tactics on communication and habits)
+## Protocol Library
+Concrete protocols extracted from the above are in `/protocols/`.  
+Index: [protocols/README.md](protocols/README.md)
 
-### Diary of a CEO (Steven Bartlett)
-Highest-performing / most actionable relevant episodes:
-- James Clear — tiny habits that actually stick / identity and systems
-- Anna Lembke — dopamine, cravings, and digital habits
-- Jordan Peterson — becoming the person you want to be
-- Mo Gawdat — happiness and brain training
-- Nir Eyal — habit-forming products and attention
-- Jocko Willink — discipline, 70% rule, extreme ownership
-- Simon Sinek — difficult conversations and leadership
-- Joe Dispenza — morning routines and identity change
+Current protocols:
+- Morning Light for Circadian Alignment
+- Identity-Based Habit Cue
+- Deep Work Block
+- Implementation Intention
+- Trust Behavior Checklist
+- Weekly Performance Review
+- Set Your House in Order
+- Dopamine Boundary
 
 ## Integration Notes
-- Speed of Trust supplies the relational and organizational layer that sits on top of individual habit/focus systems.
-- Peterson’s rules supply the meaning, responsibility, and order/chaos framing for the mindset module.
-- Modern Wisdom + Diary of a CEO supply high-reach, protocol-level content that can feed the protocol library and content channels.
+- Core tier feeds the primary dashboard modules (habits, deep work, trust behaviors, recovery, weekly review).
+- Supporting tier supplies mindset framing and additional recovery protocols.
+- Motivational tier supplies content cards and community workshop material.
